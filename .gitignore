@@ -1,0 +1,31 @@
+# Java compiled files
+*.class
+
+# Build folders
+target/
+bin/
+build/
+
+# VS Code settings
+.vscode/
+
+# Eclipse settings (if applicable)
+.settings/
+.classpath
+.project
+
+# IntelliJ settings
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
