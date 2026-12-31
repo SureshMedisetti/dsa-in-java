@@ -13,7 +13,7 @@ public class RotateString {
 
         String doubled = str + goal;
 
-        return doubled.contains(str);
+        return doubled.contains(goal);
     }
     public static void main(String[] args) {
         RotateString rs = new RotateString();
